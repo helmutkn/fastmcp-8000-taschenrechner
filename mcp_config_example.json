@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "taschenrechner": {
+      "command": "C:\\Users\\helmu\\Desktop\\cursor_projects\\fastmcp-8000-taschenrechner\\venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\helmu\\Desktop\\cursor_projects\\fastmcp-8000-taschenrechner\\server.py"
+      ],
+      "env": {}
+    }
+  }
+}
